@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" role="img" aria-label="Problem Solving">
+  <rect width="1600" height="1000" fill="#f2f4f7"/>
+
+  <g transform="translate(800 500) scale(1.5) translate(-800 -376)">
+    <g stroke="#64748b" stroke-width="8" stroke-linecap="round">
+      <line x1="800" y1="220" x2="650" y2="380"/>
+      <line x1="800" y1="220" x2="950" y2="380"/>
+      <line x1="650" y1="380" x2="560" y2="540"/>
+      <line x1="650" y1="380" x2="740" y2="540"/>
+      <line x1="950" y1="380" x2="860" y2="540"/>
+      <line x1="950" y1="380" x2="1040" y2="540"/>
+    </g>
+
+    <g stroke="#f2f4f7" stroke-width="6">
+      <circle cx="800" cy="220" r="38" fill="#06b6d4"/>
+      <circle cx="650" cy="380" r="34" fill="#1e293b"/>
+      <circle cx="950" cy="380" r="34" fill="#1e293b"/>
+      <circle cx="560" cy="540" r="30" fill="#1e293b"/>
+      <circle cx="740" cy="540" r="30" fill="#1e293b"/>
+      <circle cx="860" cy="540" r="30" fill="#1e293b"/>
+      <circle cx="1040" cy="540" r="30" fill="#06b6d4"/>
+    </g>
+  </g>
+</svg>
