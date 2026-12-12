@@ -3,6 +3,8 @@ bookshelf:
     items:
       - name: "Designing Data-Intensive Applications"
         link: "https://www.oreilly.com/library/view/designing-data-intensive-applications/9781491903063/"
+      - name: "Operating Systems: Three Easy Pieces"
+        link: "https://pages.cs.wisc.edu/~remzi/OSTEP/"
       - name: "Grokking Algorithms"
         link: "https://www.oreilly.com/library/view/grokking-algorithms/9781617292231/"
       - name: "Dive Into Design Patterns"
@@ -54,6 +56,12 @@ bookshelf:
             link: "https://www.microsoft.com/en-us/research/wp-content/uploads/2011/10/ConsistencyAndBaseballReport.pdf"
           - name: "Security vulnerabilities in DNS and DNSSEC"
             link: "http://www.chrismitchell.net/svidad.pdf"
+          - name: "Microsecond Consensus for Microsecond Applications"
+            link: "https://arxiv.org/pdf/2010.06288"
+          - name: "P4CE: Consensus over RDMA at Line Speed"
+            link: "https://inria.hal.science/hal-04895326v1/document"
+          - name: "P4CEMaker: automated hardware acceleration of consensus protocols"
+            link: "https://inria.hal.science/hal-05317064"
 
       - name: "Systems"
         items:
@@ -93,7 +101,15 @@ bookshelf:
             link: "https://people.csail.mit.edu/alizadeh/papers/dctcp-sigcomm10.pdf"
           - name: "Why Cryptosystems Fail"
             link: "https://www.cl.cam.ac.uk/archive/rja14/Papers/wcf.pdf"
-
+          - name: "ResPCT: Fast Checkpointing in Non-volatile Memory for Multi-threaded Applications"
+            link: "https://tropars.github.io/downloads/pdf/publications/eurosys2022-KRD-ResPCT.pdf"
+          - name: "Crazy: Unifying Memory & CPU Management Subsystems"
+            link: "https://dl.acm.org/doi/epdf/10.1145/3725783.3764398"
+          - name: "FAHO: A Time-Sharing System for PIM-based Applications"
+            link: "https://dl.acm.org/doi/epdf/10.1145/3828161.3857879"
+          - name: "XTC, A Research Platform for Optimizing AI Workload Operators"
+            link: "https://inria.hal.science/hal-05460129"
+         
       - name: "Cloud and Virtualization"
         items:
           - name: "Serverless in the Wild: Characterizing and Optimizing the Serverless Workload at a Large Cloud Provider"
@@ -106,6 +122,10 @@ bookshelf:
             link: "https://www.waldspurger.org/carl/papers/esx-mem-osdi02.pdf"
           - name: "Unikernels: Library Operating Systems for the Cloud"
             link: "https://mort.io/publications/pdf/asplos13-unikernels.pdf"
+          - name: "Everything You Need to Know About Virtual Machine Live Migration Between Heterogeneous Processors"
+            link: "https://dl.acm.org/doi/epdf/10.1145/3767295.3803609"
+          - name: "Verification of a Self-configuration Protocol for Distributed Applications in the Cloud"
+            link: "https://inria.hal.science/hal-00806914/document"
 
       - name: "AI"
         items:
