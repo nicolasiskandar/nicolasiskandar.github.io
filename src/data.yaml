@@ -62,6 +62,8 @@ bookshelf:
             link: "https://inria.hal.science/hal-04895326v1/document"
           - name: "P4CEMaker: automated hardware acceleration of consensus protocols"
             link: "https://inria.hal.science/hal-05317064"
+          - name: "Automated Verification of Automata Communicating via FIFO and Bag Buffers"
+            link: "https://convecs.inria.fr/doc/publications/Akroun-Salaun-18.pdf"
 
       - name: "Systems"
         items:
@@ -126,6 +128,8 @@ bookshelf:
             link: "https://dl.acm.org/doi/epdf/10.1145/3767295.3803609"
           - name: "Verification of a Self-configuration Protocol for Distributed Applications in the Cloud"
             link: "https://inria.hal.science/hal-00806914/document"
+          - name: "Asynchronous Coordination of Stateful Autonomic Managers in the Cloud"
+            link: "https://cadp.inria.fr/ftp/publications/others/Abid-Salaun-dePalma-Gueye-15.pdf"
 
       - name: "AI"
         items:
